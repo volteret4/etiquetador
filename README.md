@@ -69,4 +69,4 @@ docker compose run --rm etiquetador deshacer RUN_ID
 docker compose run --rm --entrypoint python etiquetador -m pytest -q test_etiquetador.py
 ```
 
-Es un módulo de [REPEAT-ONE](https://volteret4.github.io/repeat-one-web/), y funciona igual por separado.
+Es un módulo de [tumtumpa](https://volteret4.github.io/tumtumpa-web/), y funciona igual por separado.
