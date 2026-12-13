@@ -27,6 +27,7 @@ import mutagen
 import r128gain
 import requests
 from mutagen.flac import FLAC, VCFLACDict
+MB_WS = os.environ.get("MB_BASE_URL", "http://127.0.0.1:8800/ws/2")  # mb_proxy (~/gits/pollo/mb_proxy)
 
 DATA_DIR = os.environ.get('DATA_DIR', '/data')
 TEMP_ROOTS = [p for p in os.environ.get(
@@ -38,7 +39,7 @@ LOOSE_ROOTS = [p for p in os.environ.get('LOOSE_ROOTS', '').split(':') if p]
 INBOX_ROOTS = [p for p in os.environ.get('INBOX_ROOTS', '').split(':') if p]
 DISCOGS_TOKEN = os.environ.get('DISCOGS_TOKEN', '')
 UA = 'etiquetador/1.0 ( https://github.com/volteret4/etiquetador )'
-MB = 'https://musicbrainz.org/ws/2'
+MB = MB_WS
 DISCOGS = 'https://api.discogs.com'
 
 AUDIO_EXTS = {'.flac', '.mp3', '.ogg', '.m4a', '.wv', '.ape', '.wav', '.wma', '.opus'}
