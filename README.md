@@ -2,6 +2,8 @@
 
 Completa las etiquetas que suelen faltar en la música descargada: **sello original**, **género**, **ReplayGain** y, en canciones sueltas, **BPM**. Nunca toca artista, álbum ni título: solo puede escribir una lista cerrada de etiquetas (`WRITABLE` en `etiquetador.py`).
 
+**[Instalación](#instalación)** · **[Uso](#uso)** · [Documentación](https://volteret4.github.io/docs/proyectos/etiquetador/)
+
 Sin `--write` no cambia nada: genera un informe con lo que haría. Con `--write`, cada ejecución guarda un diario para poder deshacerla.
 
 | Orden | Sobre qué | Qué hace |
@@ -33,6 +35,8 @@ En `.env`, pon en `MUSICA` tu carpeta de música y en `TEMP_ROOTS` las subcarpet
 ```bash
 docker compose build
 ```
+
+## Uso
 
 Primero, un informe sin escribir nada:
 
